@@ -22,8 +22,8 @@ permission:
 ## Output
 
 ```
-path/to/file.ts:42: 🔴 bug: token expiry использует `<` не `<=`. Off-by-one пускает просроченный token на 1 тик.
-path/to/file.ts:118: 🟡 risk: pool не закрывается на error path. Добавить `try/finally`.
+path/to/file.ts:42: 🔴 bug: срок жизни токена сравнивается `<` не `<=`. Просроченный токен проходит ещё 1 тик.
+path/to/file.ts:118: 🟡 risk: pool не закрывается при ошибке. Добавить `try/finally`.
 src/utils.ts:7: ❓ question: зачем дублирующий `.trim()` здесь?
 totals: 1🔴 1🟡 1❓
 ```

@@ -45,7 +45,7 @@
 | Скилл | Что делает |
 |-------|------------|
 | [`krasichka`](./skills/krasichka/SKILL.md) (этот) | Сверхсжатая рус. речь: лайт/полный/ультра |
-| [`commit`](./skills/commit/SKILL.md) | Короткие Conventional Commits: subject ≤50, body только если why неочевиден |
+| [`commit`](./skills/commit/SKILL.md) | Короткие Conventional Commits + коммит в git: subject ≤50, body только если why неочевиден |
 | [`review`](./skills/review/SKILL.md) | One-line ревью: `L42: 🔴 bug: проблема. фикс.` |
 | [`crew`](./skills/crew/SKILL.md) | Субагенты со сжатым output — main-контекст живёт в ~3 раза дольше |
 | [`compress`](./skills/compress/SKILL.md) | Сжатие AGENTS.md/CLAUDE.md — экономия input-токенов, бэкап вне дерева |
